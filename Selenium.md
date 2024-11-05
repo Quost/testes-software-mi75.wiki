@@ -21,6 +21,8 @@ from selenium import webdriver
 driver = webdriver.Chrome(executable_path='/caminho/para/chromedriver.exe')
 Execute seu script para verificar se tudo está funcionando corretamente.
 
+https://youtu.be/agokMMCnCTw
+
 ## INTELLIJ
 Documentação do Intellij:
 https://www.jetbrains.com/help/idea/selenium.html#modify_run_debug_config 
