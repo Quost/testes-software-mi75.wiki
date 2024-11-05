@@ -17,8 +17,8 @@ Baixe o driver do navegador que você pretende usar (por exemplo, ChromeDriver p
 Mova o driver para uma pasta de sua escolha e adicione o caminho dessa pasta ao seu script Python. Por exemplo:
 
 
-from selenium import webdriver
-driver = webdriver.Chrome(executable_path='/caminho/para/chromedriver.exe')
+from selenium import webdriver driver = webdriver.Chrome(executable_path='/caminho/para/chromedriver.exe')
+
 Execute seu script para verificar se tudo está funcionando corretamente.
 
 Video de onde foi retirado os dados: https://youtu.be/agokMMCnCTw
