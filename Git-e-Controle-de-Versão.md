@@ -20,3 +20,14 @@ Abra o terminal (ou Git Bash no Windows) e execute os seguintes comandos:
 git config --global user.name "Seu Nome"
 git config --global user.email "seu.email@exemplo.com"
 ```
+Esses comandos informam ao Git seu nome e email, que serão associados aos seus commits.
+
+### 2. Criando um Repositório
+
+O repositório é onde o Git armazena todas as informações e mudanças do projeto.
+
+Para iniciar um repositório, vá até a pasta do seu projeto e digite o comando:
+
+```bash
+git init
+```
