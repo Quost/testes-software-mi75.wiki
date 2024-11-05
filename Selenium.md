@@ -10,7 +10,14 @@ Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu 
 
 ## INTELLIJ
 Antes de acessar a documentação, é necessário verificar se o pluggin do Selenium está instalado, para isso siga os próximos passos:
+
 ![image](https://github.com/user-attachments/assets/600fa7e8-004b-4d91-bfad-bdc70c25866b)
+Clique na opção Sellenium se já possuir e siga para a documentação, caso contrario, clique em Plugins, conforme a imagem abaixo:
+
+![image](https://github.com/user-attachments/assets/87833f12-7954-458c-b982-73e3df4c3bd8)
+Após isso em Marketplace procure por Test Automation e instale, após siga para a documentação.
+
+![image](https://github.com/user-attachments/assets/455adeef-97fa-4129-890a-54f87861e5da)
 
 
 Documentação do Intellij:
