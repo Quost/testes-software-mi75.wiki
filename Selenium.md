@@ -6,4 +6,10 @@ Selenium é um framework para testar aplicativos web. O Selenium fornece uma fer
 # Instalação
 Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu ambiente de desenvolvimento, incluindo dicas e soluções para possíveis problemas.
 
--- Your text goes here
+## VISUAL CODE
+
+
+## INTELLIJ
+
+
+## IDE
