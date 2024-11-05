@@ -10,8 +10,7 @@ Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu 
 
 
 ## INTELLIJ
-Documentação do Intellij
+Documentação do Intellij:
 https://www.jetbrains.com/help/idea/selenium.html#modify_run_debug_config 
 
-Pelo Maven:
 ## IDE
