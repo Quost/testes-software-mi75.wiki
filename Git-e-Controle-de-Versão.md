@@ -85,3 +85,13 @@ Git permite que você armazene seu repositório na nuvem, facilitando o trabalho
   ```bash
   git push
   ```
+
+### 5. Trabalhando com Branches
+
+Branches (ou ramificações) permitem que você trabalhe em novas funcionalidades ou correções de bugs sem alterar o código principal. Isso facilita o trabalho em equipe e permite que diferentes pessoas trabalhem em diferentes partes do projeto ao mesmo tempo.
+
+- **Criar uma nova branch**  
+  Para criar uma nova branch, use o comando:
+
+  ```bash
+  git branch nome_da_branch
