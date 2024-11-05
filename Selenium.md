@@ -19,6 +19,26 @@ Após isso em Marketplace procure por Test Automation e instale, após siga para
 
 ![image](https://github.com/user-attachments/assets/455adeef-97fa-4129-890a-54f87861e5da)
 
+### Baixando o selenium pelas dependencias do maven
+
+#### Buscando as dependencias do selenium para o maven
+
+Link WebDriverManager - https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager/5.9.2
+Link SeleniumChromeDriver - https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver
+
+Ao acessar um dos links clique no local indicado  e na ultima versão disponível 
+
+![DowloadWebDriverManager](https://github.com/user-attachments/assets/bf7fb35a-378c-405b-9ad4-b5f22c4ba108)
+
+Após escolher a versão, irá abrir a aba indicada abaixo, após isso, copie a dependencia que esta na caixa de teto indicada e adicione ela a suas dependencias no pom.xml 
+
+![DependenciasImagem](https://github.com/user-attachments/assets/15d17237-3c9c-4c88-b195-97ed20494829)
+
+Após fazer isso com o primeiro link, repita o processo para o segundo link.
+
+Pronto! Ao adicionar as dependencias no maven, atualize-a e pronto, o selenium está intalado ! 
+
+
 
 Documentação do Intellij:
 https://www.jetbrains.com/help/idea/selenium.html
