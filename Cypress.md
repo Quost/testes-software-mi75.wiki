@@ -13,6 +13,8 @@ Link node : https://nodejs.org/pt
 - Abra o terminal integrado na pasta do projeto
 - Utilize os comandos - npm install -D cypress  para instalar e para executar o cypress npx cypress open
 
+Pronto! o Cypress foi instalado e executado!
+
 ## INTELLIJ
 
 - Clicar em new project
