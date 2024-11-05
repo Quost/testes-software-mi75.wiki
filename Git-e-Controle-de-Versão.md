@@ -31,3 +31,15 @@ Para iniciar um repositório, vá até a pasta do seu projeto e digite o comando
 ```bash
 git init
 ```
+
+Esse comando cria uma nova pasta `.git` dentro do seu projeto, onde o Git guardará o histórico.
+
+### 3. Primeiros Comandos
+
+Aqui estão alguns dos comandos mais comuns do Git:
+
+- **Adicionar arquivos ao repositório**  
+  Sempre que você faz mudanças nos arquivos, precisa informá-las ao Git antes de criar um ponto de histórico. Use o comando:
+
+  ```bash
+  git add nome_do_arquivo
