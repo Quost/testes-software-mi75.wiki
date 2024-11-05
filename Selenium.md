@@ -7,7 +7,7 @@ Selenium é um framework para testar aplicativos web. O Selenium fornece uma fer
 Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu ambiente de desenvolvimento, incluindo dicas e soluções para possíveis problemas.
 
 ## VISUAL CODE
-Abra o terminal no VSCode (pode usar o atalho Ctrl+`).
+Abra o terminal no VSCode (pode usar o atalho Ctrl + `).
 
 Instale o Selenium usando o pip (gerenciador de pacotes do Python). Digite o seguinte comando:
 
@@ -16,12 +16,12 @@ Baixe o driver do navegador que você pretende usar (por exemplo, ChromeDriver p
 
 Mova o driver para uma pasta de sua escolha e adicione o caminho dessa pasta ao seu script Python. Por exemplo:
 
-python
+
 from selenium import webdriver
 driver = webdriver.Chrome(executable_path='/caminho/para/chromedriver.exe')
 Execute seu script para verificar se tudo está funcionando corretamente.
 
-https://youtu.be/agokMMCnCTw
+Video de onde foi retirado os dados: https://youtu.be/agokMMCnCTw
 
 ## INTELLIJ
 Documentação do Intellij:
