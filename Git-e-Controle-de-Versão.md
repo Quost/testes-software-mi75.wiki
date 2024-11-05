@@ -1,0 +1,22 @@
+# Introdução ao Git e Controle de Versão
+
+## O que é Git?
+
+Git é uma ferramenta de controle de versão muito usada por programadores e equipes de desenvolvimento para acompanhar as mudanças em um projeto. Ele permite criar uma “linha do tempo” de todas as alterações feitas nos arquivos, facilitando o trabalho em equipe e o rastreamento do histórico de um projeto.
+
+## Por que usar Git?
+
+Imagine que você está desenvolvendo um software com outras pessoas. Se todos fizerem mudanças nos arquivos sem controle, pode ser difícil manter o projeto organizado e rastrear quem fez o quê. Com o Git, cada pessoa pode fazer mudanças de forma independente, e o Git ajuda a gerenciar e combinar essas alterações de maneira segura.
+
+## Passos Básicos para Usar o Git
+
+### 1. Instalação e Configuração Inicial
+
+Antes de começar a usar o Git, é necessário configurá-lo para identificar as mudanças feitas por você. Isso é feito uma vez por máquina. 
+
+Abra o terminal (ou Git Bash no Windows) e execute os seguintes comandos:
+
+```bash
+git config --global user.name "Seu Nome"
+git config --global user.email "seu.email@exemplo.com"
+```
