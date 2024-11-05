@@ -21,7 +21,7 @@ Após isso em Marketplace procure por Test Automation e instale, após siga para
 
 
 Documentação do Intellij:
-https://www.jetbrains.com/help/idea/selenium.html#modify_run_debug_config 
+https://www.jetbrains.com/help/idea/selenium.html
 
 
 ## IDE
