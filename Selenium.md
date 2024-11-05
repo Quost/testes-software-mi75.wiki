@@ -9,6 +9,7 @@ Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu 
 ## VISUAL CODE
 
 ## INTELLIJ
+### Bainxando o Selenium pelo Plugin
 OBS: IntelliJ Community não possui Selenium, por isso o passo a passo refere-se a versão 2024.2.4
 
 Antes de acessar a documentação, é necessário verificar se o pluggin do Selenium está instalado, para isso siga os próximos passos:
