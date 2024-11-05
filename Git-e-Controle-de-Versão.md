@@ -1,5 +1,7 @@
 # Introdução ao Git e Controle de Versão
 
+![image](https://github.com/user-attachments/assets/0fbfb08e-bfb1-491d-8809-01b2f15b9d46)
+
 ## O que é Git?
 
 Git é uma ferramenta de controle de versão muito usada por programadores e equipes de desenvolvimento para acompanhar as mudanças em um projeto. Ele permite criar uma “linha do tempo” de todas as alterações feitas nos arquivos, facilitando o trabalho em equipe e o rastreamento do histórico de um projeto.
