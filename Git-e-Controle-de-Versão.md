@@ -43,3 +43,11 @@ Aqui estão alguns dos comandos mais comuns do Git:
 
   ```bash
   git add nome_do_arquivo
+  ```
+
+- **Salvar as mudanças**  
+  Depois de adicionar as alterações, você precisa "commitar" (salvar) as mudanças. Um commit representa um ponto de versão no projeto. Execute:
+
+  ```bash
+  git commit -m "Mensagem que descreve a mudança"
+  ```
