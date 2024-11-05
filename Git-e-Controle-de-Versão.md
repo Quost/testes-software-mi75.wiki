@@ -95,3 +95,72 @@ Branches (ou ramificações) permitem que você trabalhe em novas funcionalidade
 
   ```bash
   git branch nome_da_branch
+  ```
+
+Esse comando cria uma nova branch localmente, mas você ainda não está nela.
+
+- **Trocar para a nova branch**  
+  Para começar a trabalhar na branch que você criou, use:
+
+  ```bash
+  git checkout nome_da_branch
+  ```
+
+  Ou, a partir do Git 2.23, você pode criar e trocar para a branch ao mesmo tempo com:
+
+  ```bash
+  git switch -c nome_da_branch
+  ```
+
+- **Fazer alterações e commit na nova branch**  
+  Agora, qualquer alteração que você fizer e commitar ficará salva apenas nessa branch, mantendo a branch principal (`main` ou `master`) intacta.
+
+- **Enviar a branch para o repositório remoto**  
+  Quando você termina de trabalhar na branch e deseja enviar suas alterações para o repositório remoto, use:
+
+  ```bash
+  git push -u origin nome_da_branch
+  ```
+
+  O parâmetro `-u` define a branch no repositório remoto como o padrão para futuros `git push`, facilitando o envio de novas alterações na mesma branch.
+
+- **Voltar para a branch principal**  
+  Se precisar voltar para a branch principal, use:
+
+  ```bash
+  git checkout main
+  ```
+
+  Ou, a partir do Git 2.23, você pode usar:
+
+  ```bash
+  git switch main
+  ```
+
+### Exercício Prático com Branches
+
+1. Crie uma nova branch chamada `nova_funcionalidade`:
+
+   ```bash
+   git branch nova_funcionalidade
+   ```
+
+2. Troque para essa nova branch:
+
+   ```bash
+   git checkout nova_funcionalidade
+   ```
+
+3. Faça algumas alterações em um arquivo e commit na branch `nova_funcionalidade`.
+
+4. Envie a nova branch para o repositório remoto:
+
+   ```bash
+   git push -u origin nova_funcionalidade
+   ```
+
+5. Volte para a branch principal (`main`):
+
+   ```bash
+   git checkout main
+   ```
