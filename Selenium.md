@@ -3,7 +3,7 @@ Nesta seção, abordaremos o que é o Selenium, suas funcionalidades principais 
 
 Selenium é um framework para testar aplicativos web. O Selenium fornece uma ferramenta de reprodução para a criação de testes funcionais sem a necessidade de aprender uma linguagem de script de teste. Ele executa testes de funcionalidades da aplicação web e testes de compatibilidade entre browser e plataformas diferentes.
 
-# Instalação
+# Instalação Selenium
 Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu ambiente de desenvolvimento, incluindo dicas e soluções para possíveis problemas.
 
 ## VISUAL CODE
@@ -44,6 +44,17 @@ Pronto! Ao adicionar as dependencias no maven, atualize-a e pronto, o selenium e
 
 Documentação do Intellij:
 https://www.jetbrains.com/help/idea/selenium.html
+
+
+## IDE
+
+
+# Instalação Cypress
+
+## VISUAL STUDIO
+
+
+## INTELLIJ
 
 
 ## IDE
