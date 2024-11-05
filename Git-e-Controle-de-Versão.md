@@ -51,3 +51,35 @@ Aqui estão alguns dos comandos mais comuns do Git:
   ```bash
   git commit -m "Mensagem que descreve a mudança"
   ```
+
+- **Verificar o status do repositório**  
+  Para ver quais arquivos foram modificados e ainda não foram salvos, use:
+
+  ```bash
+  git status
+  ```
+
+- **Ver o histórico de mudanças**  
+  Para ver todos os commits feitos no repositório, use:
+
+  ```bash
+  git log
+  ```
+
+### 4. Trabalhando com Repositórios Remotos
+
+Git permite que você armazene seu repositório na nuvem, facilitando o trabalho em equipe. GitHub é um dos serviços mais populares para isso.
+
+- **Clonar um repositório**  
+  Para copiar um repositório do GitHub para sua máquina, use o comando:
+
+  ```bash
+  git clone url_do_repositorio
+  ```
+
+- **Enviar mudanças para o GitHub**  
+  Depois de fazer um commit, você pode enviar as mudanças para o GitHub com:
+
+  ```bash
+  git push
+  ```
