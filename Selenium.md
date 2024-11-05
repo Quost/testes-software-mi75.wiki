@@ -9,6 +9,8 @@ Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu 
 ## VISUAL CODE
 
 ## INTELLIJ
+OBS: IntelliJ Community não possui Selenium, por isso o passo a passo refere-se a versão 2024.2.4
+
 Antes de acessar a documentação, é necessário verificar se o pluggin do Selenium está instalado, para isso siga os próximos passos:
 
 ![image](https://github.com/user-attachments/assets/600fa7e8-004b-4d91-bfad-bdc70c25866b)
