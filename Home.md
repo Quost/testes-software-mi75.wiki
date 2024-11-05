@@ -1,4 +1,4 @@
-# Testes de Software e Entrega Contínua - Wiki
+# Testes de Software e Entrega Contínua
 
 Bem-vindos à Wiki da Unidade Curricular de **Testes de Software e Entrega Contínua**! Este espaço é dedicado ao aprendizado e à colaboração entre todos os participantes, com o objetivo de construir uma base sólida de conhecimento em testes de software e práticas de automação. Aqui, você encontrará guias, tutoriais, exemplos práticos e materiais complementares das aulas.
 
