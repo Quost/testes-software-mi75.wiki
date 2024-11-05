@@ -97,7 +97,7 @@ Branches (ou ramificações) permitem que você trabalhe em novas funcionalidade
   git branch nome_da_branch
   ```
 
-Esse comando cria uma nova branch localmente, mas você ainda não está nela.
+  Esse comando cria uma nova branch localmente, mas você ainda não está nela.
 
 - **Trocar para a nova branch**  
   Para começar a trabalhar na branch que você criou, use:
