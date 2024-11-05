@@ -4,4 +4,6 @@ Bem-vindos à Wiki da Unidade Curricular de **Testes de Software e Entrega Cont�
 
 Cada seção desta Wiki será construída ao longo do curso, permitindo que todos acompanhem e contribuam para o desenvolvimento do conteúdo. Não hesite em compartilhar suas experiências, sugestões e dúvidas!
 
+Este texto foi adicionado por Gabriel Volles Marinho
+
 
