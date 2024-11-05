@@ -4,6 +4,14 @@
 
 ## VISUAL STUDIO
 
+### Instalando o cypress atravéz do node
+
+- Verifique se o node está instalado no seu computador. ( use o comando node -v no cmd) 
+- Se o node não estiver instalado, segue o link do dowload do node.
+Link node : https://nodejs.org/pt
+- Após estar com o node instalado, crie uma nova pasta para o projeto e abra ela com o vscode
+- Abra o terminal integrado na pasta do projeto
+- Utilize os comandos - npm install -D cypress  para instalar e para executar o cypress npx cypress open
 
 ## INTELLIJ
 
