@@ -13,4 +13,15 @@ Aqui, você encontrará um guia passo a passo para configurar o Selenium no seu 
 Documentação do Intellij:
 https://www.jetbrains.com/help/idea/selenium.html#modify_run_debug_config 
 
+Criar um novo arquivo MAVEN 
+adicionar no pom.xml:
+
+<dependencies>
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+        <artifactId>selenium-java</artifactId>
+        <version>4.9.0</version> 
+    </dependency>
+</dependencies>
+
 ## IDE
