@@ -23,7 +23,7 @@ Após isso em Marketplace procure por Test Automation e instale, após siga para
 
 ### Baixando o selenium pelas dependencias do maven
 
-#### Buscando as dependencias do selenium para o maven
+Buscando as dependencias do selenium para o maven
 
 Link WebDriverManager - https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager/5.9.2
 Link SeleniumChromeDriver - https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver
