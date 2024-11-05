@@ -40,7 +40,7 @@ Após fazer isso com o primeiro link, repita o processo para o segundo link.
 
 Pronto! Ao adicionar as dependencias no maven, atualize-a e pronto, o selenium está intalado ! 
 
-###Exemplo de código:
+### Exemplo de código:
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
