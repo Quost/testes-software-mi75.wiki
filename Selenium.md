@@ -13,12 +13,12 @@ Primeiramente é necessário fazer download do chrome driver, para isso pesquise
 ![image](https://github.com/user-attachments/assets/e986ec49-86c0-4d1b-9f3e-76a2a19c6d4e)
 Agora copie o link e cole em uma aba nova do google chrome, dessa forma vai baixar o arquivo do chrome driver.
 Após isso entre no arquivo zipado, entre na pasta que tem la dentro e selecione o chromedriver, copie ele e cole em uma pasta que esteja aberta no seu Visual Studio Code. 
+
 ![image](https://github.com/user-attachments/assets/ec5dd00d-6beb-4139-a855-552dc94de294)
 ![image](https://github.com/user-attachments/assets/79bd3622-5f7e-4b9a-a6cf-2e4aa9caa232)
 ![image](https://github.com/user-attachments/assets/7d993531-875c-44d1-ba56-56e6ed8cb01f)
 ![image](https://github.com/user-attachments/assets/0b5c7e64-0164-49eb-b06f-1974580227b4)
 Por fim entre no Visual Studio Code, baixe a biblioteca python, dê um pip install Selenium no terminal e crie um arquivo .py, dentro deste arquivo desenvolva seu código. Ao final tem o link de um código básico que pode ser usado, você pode mudar o link do site que quer entrar e o que quer pesquisar, ou se quiser pode fazer outras alterações que você desejar. Você pode rodar o projeto dando play no código ou através do python nome do arquivo.
-
 ![image](https://github.com/user-attachments/assets/d0936b8e-bcf8-4662-b924-999236a11cbf)
 ![image](https://github.com/user-attachments/assets/4fb37202-8599-48e9-bf28-096dc48e759b)
 ![image](https://github.com/user-attachments/assets/bdf54bb2-65bf-4bdf-a5e8-2e22a7072482)
