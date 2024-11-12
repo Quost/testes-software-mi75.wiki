@@ -69,13 +69,13 @@ Pronto! Ao adicionar as dependencias no maven voce precisa atualizar as dependen
  Pronto, você concluiu a instalação e está pronto para utilizar o selenium!
 
 ### Exemplo de código:
- import io.github.bonigarcia.wdm.WebDriverManager;
- import org.openqa.selenium.By;
- import org.openqa.selenium.WebDriver;
- import org.openqa.selenium.WebElement;
- import org.openqa.selenium.chrome.ChromeDriver;
+  import io.github.bonigarcia.wdm.WebDriverManager;
+  import org.openqa.selenium.By;
+  import org.openqa.selenium.WebDriver;
+  import org.openqa.selenium.WebElement;
+  import org.openqa.selenium.chrome.ChromeDriver;
 
- public class Teste {
+  public class Teste {
     public static void main(String[] args) {
 
         WebDriverManager.chromedriver().setup();
@@ -101,7 +101,7 @@ Pronto! Ao adicionar as dependencias no maven voce precisa atualizar as dependen
             driver.quit();
         }
     }
- }
+  }
 
 
 
