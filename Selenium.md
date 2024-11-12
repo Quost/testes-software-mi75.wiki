@@ -58,7 +58,7 @@ Após escolher a versão, irá abrir a aba indicada abaixo, após isso, copie a 
 
 Após fazer isso com o primeiro link, repita o processo para o segundo link.
 
-Pronto! Ao adicionar as dependencias no maven.
+Pronto! Ao adicionar as dependencias no maven voce precisa atualizar as dependencias.
 
 ### Atualizando as dependencias 
 
