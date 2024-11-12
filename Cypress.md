@@ -18,6 +18,12 @@ Pronto! o Cypress foi instalado e executado!
 
 ## INTELLIJ
 
+- Clicar no menu hambúrguer
+- Clicar em settings
+- Clicar em plugins
+- Pesquisar por "Test Automation"
+- Instalar o plugin
+- Reiniciar a IDE
 - Clicar em new project
 - Selecionar a opção de criar com cypress
 - Selecione o intérprete de node
