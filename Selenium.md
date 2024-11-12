@@ -58,16 +58,24 @@ Após escolher a versão, irá abrir a aba indicada abaixo, após isso, copie a 
 
 Após fazer isso com o primeiro link, repita o processo para o segundo link.
 
-Pronto! Ao adicionar as dependencias no maven, atualize-a e pronto, o selenium está intalado ! 
+Pronto! Ao adicionar as dependencias no maven.
+
+### Atualizando as dependencias 
+
+ Abra o painel do maven e clique no local indicado para atualizar as dependencias
+
+![Atualizando Dependencias](https://github.com/user-attachments/assets/ba3f69e1-5ac0-4cf8-a1f1-1157f47654db)
+
+ Pronto, você concluiu a instalação e está pronto para utilizar o selenium!
 
 ### Exemplo de código:
-import io.github.bonigarcia.wdm.WebDriverManager;
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.chrome.ChromeDriver;
+ import io.github.bonigarcia.wdm.WebDriverManager;
+ import org.openqa.selenium.By;
+ import org.openqa.selenium.WebDriver;
+ import org.openqa.selenium.WebElement;
+ import org.openqa.selenium.chrome.ChromeDriver;
 
-public class Teste {
+ public class Teste {
     public static void main(String[] args) {
 
         WebDriverManager.chromedriver().setup();
@@ -93,7 +101,7 @@ public class Teste {
             driver.quit();
         }
     }
-}
+ }
 
 
 
